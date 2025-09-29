@@ -17,10 +17,10 @@ public class HumanInfo {
         this.birthday = birthday;
     }
 
-    public void printInfo() {
-        System.out.println("HumanInfo: Name: %s, Surname: %s".formatted(name, surname));
-        System.out.println("Birthday:");
-        birthday.printInfo();
+    @Override
+    public String toString() {
+        return "HumanInfo: Name: %s, Surname: %s".formatted(name, surname) +
+                "\nBirthday: " + birthday.toString();
     }
 
     public String getName() {

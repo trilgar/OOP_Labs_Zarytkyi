@@ -17,10 +17,10 @@ public class Exam {
         this.dateOfExam = dateOfExam;
     }
 
-    public void printInfo() {
-        System.out.println("Exam: ExamName: %s, Exam Grade: %s".formatted(examName, grade));
-        System.out.println("Date of exam: ");
-        dateOfExam.printInfo();
+    @Override
+    public String toString() {
+        return "Exam: ExamName: %s, Exam Grade: %s".formatted(examName, grade) +
+                "\nDate of exam: " + dateOfExam.toString();
     }
 
     public String getExamName() {
