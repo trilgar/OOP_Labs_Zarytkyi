@@ -19,8 +19,9 @@ public class Date {
         this.year = year;
     }
 
-    public void printInfo() {
-        System.out.println("Date: %s.%s.%s".formatted(day, month, year));
+    @Override
+    public String toString() {
+        return "Date: %s.%s.%s".formatted(day, month, year);
     }
 
     public int getDay() {

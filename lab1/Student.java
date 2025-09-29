@@ -15,10 +15,10 @@ public class Student {
         this.info = info;
     }
 
-    public void printInfo() {
-        System.out.println("Student info: Level of degree: %s".formatted(levelOfDegree));
-        System.out.println("Human Info: ");
-        info.printInfo();
+    @Override
+    public String toString() {
+        return "Student info: Level of degree: %s".formatted(levelOfDegree) +
+                "\nHuman Info: " + info.toString();
     }
 
     public LevelOfDegree getLevelOfDegree() {
